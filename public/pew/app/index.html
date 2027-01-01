@@ -2882,7 +2882,7 @@ const legal=`<p class="muted small" style="margin:0">By continuing you agree to 
 const skipRow=`<div class="lg-skip"><button type="button" class="link" data-a="skipaccess">Skip to access levels</button><button type="button" class="link demo-only" data-a="restart">Reset demo</button></div><div class="muted small lg-ver">Pew test version</div>`;
 function loginView(){
   const a=S.auth,e=a.err;
-  return `<div class="lg t-light home">${lgArt()}<div class="lg-form"><div class="lg-in"><div class="hi"><div class="brand" role="img" aria-label="Pew"><span class="lgw">${LOGOH}</span></div><h1 class="ponly">Take<br>a pew</h1><div class="wonly"><h1>Welcome back</h1><p class="lede">Log in to pick up where you left off.</p></div></div>
+  return `<div class="lg t-light home">${lgArt()}<div class="lg-form"><div class="lg-in"><div class="hi"><div class="brand" role="img" aria-label="Pew"><span class="lgw">${LOGOH}</span></div><h1 class="ponly">Take<br>a seat</h1><div class="wonly"><h1>Welcome back</h1><p class="lede">Log in to pick up where you left off.</p></div></div>
   ${fld('lgEmail','Email','email','auth.email',a.email,e.email,'inputmode="email" autocomplete="username" placeholder="Email"')}
   ${pwfld('lgPw','Password','auth.pw',a.pw,e.pw,'current-password')}
   <div class="between"><span class="muted small">Test version: any email and password will work.</span><button type="button" class="link" data-a="forgot">Forgot password?</button></div>
@@ -3870,7 +3870,7 @@ function person(seed){return ch(seed===21||seed===22?mych():seed===3?'armchair':
 function roleArt(k){return ch({candidate:'stool',employer:'swivel',athlete:'bench',school:'school',admin:'director'}[k])}
 const PMARK=`<svg viewBox="8 12 84 80" aria-hidden="true"><path d="M24 46V30a16 16 0 0 1 16-16h20a16 16 0 0 1 16 16v16" fill="#d9482f"/><path d="M10 50a10 10 0 0 1 20 0v8h40v-8a10 10 0 0 1 20 0v22a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8Z" fill="currentColor"/><path d="M20 78h9v7.500a4.500 4.500 0 0 1-9 0ZM71 78h9v7.500a4.500 4.500 0 0 1-9 0Z" fill="currentColor"/></svg>`;
 function loaderView(){return `<div class="loader"><div class="pewl" role="img" aria-label="Pew. Find your next seat.">${PMARK}<b>Pew</b><span>Find your next seat</span></div></div>`}
-function lgArt(){return `<div class="lg-art" aria-hidden="true"><div class="lg-tag">Take<br>a pew</div><div class="lg-sub">Your next job is waiting for you, one swipe away.</div></div>`}
+function lgArt(){return `<div class="lg-art" aria-hidden="true"><div class="lg-tag">Take<br>a seat</div><div class="lg-sub">Your next job is waiting for you, one swipe away.</div></div>`}
 function poster(k,cls,attrs,inner){return `<${attrs?'button type="button"':'div'} class="pos ${cls}" ${attrs||''} style="${chs(k)}"><span class="art ch" aria-hidden="true"><i></i></span>${inner}</${attrs?'button':'div'}>`}
 function cardInner(r,top){
   const e=empEnt(r.emp),have=myCVSkills(),hit=r.needs.filter(n=>have.includes(n)).length,pl=S.cand.playing===r.id;
