@@ -51,3 +51,17 @@ D.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'Arr
 $('.no').onclick = () => swipe(-1); $('.yes').onclick = () => swipe(1);
 D.addEventListener('click', e => { if (e.target.id === 'again') { matched = false; likes = 0; $('#two').style.visibility = ''; deal(); } });
 deal();
+
+/* The film plays silently while it is on screen. The button starts it again with sound. */
+{
+ const v = $('#fv'), b = $('#fb'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let loud = false;
+ new IntersectionObserver(([e]) => {
+  if (!e.isIntersecting) v.pause();
+  else if (!loud && !calm) v.play().catch(() => {});
+ }, { threshold: .25 }).observe(v);
+ b.onclick = () => {
+  loud = true; v.muted = false; v.loop = false; v.controls = true; v.currentTime = 0; b.hidden = true; v.play().catch(() => {}); v.focus();
+ };
+ v.onended = () => { loud = false; v.controls = false; v.muted = true; v.loop = true; b.hidden = false; };
+}
