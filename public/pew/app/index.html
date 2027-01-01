@@ -910,7 +910,7 @@ b{font-weight:800}
 .dbars span,.dbars b{position:relative}
 .flat.me h2{font-size:calc(38px*var(--fs,1))}.flat.me .dbars{margin:20px 0}.flat.me .dbars>div{min-height:50px}
 @container app (min-width:760px){.youre.flat h2{max-width:14ch;font-size:calc(66px*var(--fs,1))}.youre.flat .dn{max-width:60ch}.flat.youre{min-height:430px}.cs.rev .youre.flat{max-width:620px}.cs.rev .youre.flat h2{font-size:calc(76px*var(--fs,1))}.flat.me h2{font-size:calc(42px*var(--fs,1))}.flat.youre.me{min-height:380px}}
-.utile-icon{display:grid}
+.utile-icon{display:none}
 .pos.photo>.ph,.pos.photo>.scrim{position:absolute}
 .pos.photo>.scrim{pointer-events:none}
 @container app (max-width:759px){.full>.toast,.full~.toast,.app:has(.full) .toast{bottom:auto;top:calc(70px + var(--sat,0px))}}
@@ -933,6 +933,15 @@ b{font-weight:800}
  .stepp h3{max-width:9ch}.stepp p{max-width:22ch}
  .grid:has(>.card [data-a="viewsl"]){grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}}
 .grid>.card:has([data-a="viewsl"]){display:flex;flex-direction:column}.grid>.card:has([data-a="viewsl"])>:last-child{margin-top:auto}
+
+/* the match: the person who said yes, words underneath */
+.mw.match{--c:#fff;--d:#17181c}.mw.match .modal{background:#17181c;color:#fff}.match .modal>.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.match .scrim2{inset:34% 0 0;background:linear-gradient(transparent,rgba(16,17,20,.72) 45%,rgba(16,17,20,.95));opacity:1}
+.match .saved{justify-content:flex-end;padding:0 22px 26px}.match .saved p{margin:14px 0 20px;font-weight:600}.modal .match .saved h2,.match .modal .saved h2{font-size:clamp(44px,calc(56px*var(--fs,1)),72px)}
+@media (max-height:700px){.match .modal .saved h2{font-size:46px}}
+.match .modal .saved h2{text-wrap:balance}.match .saved .btn:not(.ghost){color:#17181c}
+/* the phone view button: an icon until you point at it */
+#vw{right:auto;left:14px;bottom:14px;height:42px;padding:0 12px;gap:0;background:rgba(21,23,28,.82)}#vw span{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .25s,opacity .2s,margin .25s}#vw:hover span,#vw:focus-visible span,#vw.on span{max-width:110px;opacity:1;margin:0 4px 0 7px}
 .scrim2{position:absolute;inset:50% 0 0;background:linear-gradient(transparent,var(--d) 85%);opacity:.75}
 .wonly{display:none}@container app (min-width:760px){.ponly{display:none}.wonly{display:block;margin-top:26px}}
 @font-face{font-family:'Rethink Sans';src:url(fonts/rethink-sans.woff2) format('woff2');font-weight:400 800;font-display:swap}
@@ -1378,7 +1387,7 @@ const SCH0=()=>({tab:'overview',name:'Westbridge University',code:'WEST-2027',se
 const sampleLogo=(t,bg,fg)=>'data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="'+bg+'"/><text x="60" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="46" fill="'+(fg||'#fff')+'">'+t+'</text></svg>');
 const AGE0=()=>({step:'dob',d:'',m:'',y:'',err:'',band:null,doc:'',file:false,selfie:false,checking:false,mismatch:false,idErr:'',idOk:false,ok:false,g:{name:'',rel:'',email:'',st:'none'}});
 const OPP0=()=>[
- {id:'op1',aid:'a1',from:'Halden & Vale',by:'Marcus Webb',kind:'Mentoring programme',title:'Mentor our 2026 graduate cohort',brief:'Six monthly sessions with 12 graduates, on video or in person. We would love your take on resilience at work.',pay:'£1,800 for six sessions',fee:1800,when:'Nov to Jan',st:'sent',sentAt:'Mon 21 Sep, 09:10',ageDays:3,readAt:null,repliedAt:null,nudged:false,msgs:[{f:'org',t:'Hi Tessa, we would love you to mentor our graduate cohort. Would this suit your diary?',at:'Mon 21 Sep, 09:10'}]},
+ {id:'op1',aid:'a1',from:'Halden & Vale',by:'Marcus Webb',kind:'Mentoring programme',title:'Mentor our 2027 graduate cohort',brief:'Six monthly sessions with 12 graduates, on video or in person. We would love your take on resilience at work.',pay:'£1,800 for six sessions',fee:1800,when:'Nov to Jan',st:'sent',sentAt:'Mon 21 Sep, 09:10',ageDays:3,readAt:null,repliedAt:null,nudged:false,msgs:[{f:'org',t:'Hi Tessa, we would love you to mentor our graduate cohort. Would this suit your diary?',at:'Mon 21 Sep, 09:10'}]},
  {id:'op2',aid:'a1',from:'Brightwater Engineering',by:'Dr Amina Yusuf',kind:'Speaking',title:'Keynote for our apprentice welcome day',brief:'A 30 minute keynote and Q&A for 60 new apprentices.',pay:'£350',fee:350,when:'Tue 6 Oct',st:'read',sentAt:'Fri 18 Sep, 14:02',ageDays:5,readAt:'Fri 18 Sep, 16:40',repliedAt:null,nudged:false,msgs:[{f:'org',t:'Hello Tessa, could you open our apprentice welcome day? We have 60 new starters.',at:'Fri 18 Sep, 14:02'}]},
  {id:'op3',aid:'a1',from:'Marram Coastal Trust',by:'Ola Bennett',kind:'Job',title:'Community partnerships lead (part-time)',brief:'Three days a week building links between the trust and local clubs and schools.',pay:'£32,000 pro rata',fee:0,when:'From January',st:'sent',sentAt:'Tue 22 Sep, 11:30',ageDays:1,readAt:null,repliedAt:null,nudged:false,msgs:[{f:'org',t:'Hi Tessa, your background looks a great fit for this role. Have a look and tell us what you think.',at:'Tue 22 Sep, 11:30'}]}
 ];
@@ -1408,7 +1417,7 @@ const init=()=>({
   screen:'loading',view:'desktop',anim:false,scale:1,modal:null,toast:null,survey:null,
   rules:{blind:true,deadline:5,chatbot:true,avatar:true,reasons:true,commission:15,bookingFee:5,placement:12,tail:12},
   prefs:{candidate:P0('candidate'),employer:P0('employer'),athlete:P0('athlete'),school:P0('school'),admin:P0('admin')},notifs:{candidate:[],employer:[],athlete:[],school:[],admin:[]},push:null,
-  auth:{email:'',pw:'',show:false,name:'',level:'',err:{}},user:null,demoNow:null,bookings:[{id:'q1',aid:'a1',from:'Halden & Vale',msg:'Could you run a 45 minute session for our 2026 graduate intake?',date:'Wed 14 Oct',len:45,fmt:'Video',fee:300,st:'requested'},{id:'q2',aid:'a1',from:'Severn Valley University careers team',msg:'We would love you at our careers fair. Two short talks and a Q&A.',date:'Fri 20 Nov',len:90,fmt:'In person',fee:550,st:'requested'},{id:'q3',aid:'a1',from:'Fieldwork Studio',msg:'A short talk on resilience for our new starters, over video.',date:'Tue 3 Nov',len:45,fmt:'Video',fee:300,st:'requested'},{id:'q4',aid:'a1',from:'Redgrave Freight',msg:'Our apprentices would love to hear how you prepared for big races.',date:'Thu 12 Nov',len:60,fmt:'Video',fee:400,st:'requested'},{id:'q5',aid:'a4',from:'Kestrel Mutual',msg:'A session on bouncing back for our graduate scheme.',date:'Tue 27 Oct',len:60,fmt:'Video',fee:350,st:'accepted'},{id:'q6',aid:'a2',from:'Marram Coastal Trust',msg:'Captaincy and teamwork, for our volunteer leads.',date:'Wed 21 Oct',len:45,fmt:'In person',fee:300,st:'delivered'}],opps:OPP0(),oppDraft:'',flags:{},bill:BILL_PAID(),sch:SCH0(),proViews:{cap:412,seminar:288,settings:143,home:64},proSubs:214,badge:false,integ:{sys:null,connected:false,what:{profile:true,reel:true,screening:true,notes:false},when:'interview',log:[]},
+  auth:{email:'',pw:'',show:false,name:'',level:'',err:{}},user:null,demoNow:null,bookings:[{id:'q1',aid:'a1',from:'Halden & Vale',msg:'Could you run a 45 minute session for our 2027 graduate intake?',date:'Wed 14 Oct',len:45,fmt:'Video',fee:300,st:'requested'},{id:'q2',aid:'a1',from:'Severn Valley University careers team',msg:'We would love you at our careers fair. Two short talks and a Q&A.',date:'Fri 20 Nov',len:90,fmt:'In person',fee:550,st:'requested'},{id:'q3',aid:'a1',from:'Fieldwork Studio',msg:'A short talk on resilience for our new starters, over video.',date:'Tue 3 Nov',len:45,fmt:'Video',fee:300,st:'requested'},{id:'q4',aid:'a1',from:'Redgrave Freight',msg:'Our apprentices would love to hear how you prepared for big races.',date:'Thu 12 Nov',len:60,fmt:'Video',fee:400,st:'requested'},{id:'q5',aid:'a4',from:'Kestrel Mutual',msg:'A session on bouncing back for our graduate scheme.',date:'Tue 27 Oct',len:60,fmt:'Video',fee:350,st:'accepted'},{id:'q6',aid:'a2',from:'Marram Coastal Trust',msg:'Captaincy and teamwork, for our volunteer leads.',date:'Wed 21 Oct',len:45,fmt:'In person',fee:300,st:'delivered'}],opps:OPP0(),oppDraft:'',flags:{},bill:BILL_PAID(),sch:SCH0(),proViews:{cap:412,seminar:288,settings:143,home:64},proSubs:214,badge:false,integ:{sys:null,connected:false,what:{profile:true,reel:true,screening:true,notes:false},when:'interview',log:[]},
   consent:{},policy:{ver:'1.0',date:'23 Sep 2026',changes:[]},cflow:null,priv:null,cookies:{analytics:false,personal:false},
   audit:[{at:'09:12',text:'Admin team approved Brightwater Engineering'},{at:'09:31',text:'Priya Shah viewed a candidate profile (name hidden)'},{at:'10:05',text:'Admin team processed a deletion request'},{at:'10:44',text:'Tessa Marlow published a recording'}],
   roles:ROLES0.map(r=>({...r})),
@@ -1422,7 +1431,7 @@ const init=()=>({
     org:{name:'Northgate Health Partnership',sector:'Health and care',blurb:EMP.e1.blurb,people:EMP.e1.people.map(p=>p.slice()),np:'',nr:''},
     post:POST0()},
   ath:{tab:'profile',seg:'bookings',pw:{open:{speak:true,mentor:true,advise:false,job:false},status:'Retired',skills:['pressure','lead','resil'],trained:false},name:'Tessa Marlow',head:'Former Olympic rower',bio:ATH.a1.bio,specs:['Resilience','Performing under pressure'],formats:['Live seminar'],rates:{45:300,60:400,90:550},pending:{45:null,60:null,90:null},dbs:{file:false,checking:false,verified:false},avail:{'1-2':1,'3-2':1,'5-0':1},form:{title:'',topic:'Resilience',slot:'',cap:200,rec:true},
-    reqs:[{id:'q1',from:'Halden & Vale',msg:'Could you run a 45 minute session for our 2026 graduate intake?',date:'Wed 14 Oct',st:'pending'},{id:'q2',from:'Severn Valley University careers team',msg:'We would love you at our careers fair. Two short talks and a Q&A.',date:'Fri 20 Nov',st:'pending'},{id:'q3',from:'Fieldwork Studio',msg:'A short talk on resilience for our new starters, over video.',date:'Tue 3 Nov',st:'pending'},{id:'q4',from:'Redgrave Freight',msg:'Our apprentices would love to hear how you prepared for big races.',date:'Thu 12 Nov',st:'pending'}]},
+    reqs:[{id:'q1',from:'Halden & Vale',msg:'Could you run a 45 minute session for our 2027 graduate intake?',date:'Wed 14 Oct',st:'pending'},{id:'q2',from:'Severn Valley University careers team',msg:'We would love you at our careers fair. Two short talks and a Q&A.',date:'Fri 20 Nov',st:'pending'},{id:'q3',from:'Fieldwork Studio',msg:'A short talk on resilience for our new starters, over video.',date:'Tue 3 Nov',st:'pending'},{id:'q4',from:'Redgrave Freight',msg:'Our apprentices would love to hear how you prepared for big races.',date:'Thu 12 Nov',st:'pending'}]},
   adm:{tab:'overview',seg:null,q:'',ut:'all',susp:{},grants:{},credit:{},
     onb:[{id:'o1',name:'Bramble & Finch Architects',kind:'Employer',detail:'Bath, architecture and design',st:'pending'},{id:'o2',name:'Iris Vandermeer',kind:'Athlete',detail:'Former Olympic sailor',st:'pending'},{id:'o3',name:'Dr Kwame Asante',kind:'Athlete',detail:'Performance coach. DBS check pending.',st:'pending'},{id:'o4',name:'Quay Street Clinics',kind:'Employer',detail:'Liverpool, primary care',st:'pending'},{id:'o5',name:'Hartley Green Energy',kind:'Employer',detail:'Leeds, renewables',st:'pending'},{id:'o6',name:'Leah Turnbull',kind:'Athlete',detail:'Former professional netball player',st:'pending'},{id:'o7',name:'Saltmarsh Games',kind:'Employer',detail:'Dundee, games studio',st:'pending'},{id:'o8',name:'Joel Ambrose',kind:'Athlete',detail:'Former boxing champion. Reference check pending.',st:'pending'},{id:'o9',name:'Cedar Row Solicitors',kind:'Employer',detail:'Norwich, legal services',st:'pending'},{id:'o10',name:'Mina Farouk',kind:'Athlete',detail:'Former international squash player',st:'pending'}],
     vids:[{id:'v1',who:'Candidate reel',seed:12,dur:'0:41',st:'pending'},{id:'v2',who:'Candidate reel',seed:15,dur:'0:47',st:'pending'},{id:'v3',who:'Employer role video',seed:18,dur:'0:38',st:'pending'},{id:'v4',who:'Candidate reel',seed:21,dur:'0:44',st:'pending'},{id:'v5',who:'Candidate reel',seed:24,dur:'0:39',st:'pending'},{id:'v6',who:'Athlete intro',seed:27,dur:'0:52',st:'pending'},{id:'v7',who:'Candidate reel',seed:30,dur:'0:36',st:'pending'},{id:'v8',who:'Employer role video',seed:33,dur:'0:43',st:'pending'}],
@@ -1485,6 +1494,12 @@ const DEMO0=new Date(2026,8,23,12,0),MON={Sep:8,Oct:9,Nov:10,Dec:11},DN=['Sun','
 const slotDate=str=>{const m=str.match(/(\d+) (\w+), (\d+):(\d+)/);return new Date(2026,MON[m[2]],+m[1],+m[3],+m[4])};
 const nowD=()=>S.demoNow?new Date(S.demoNow):DEMO0;
 const hoursTo=str=>(slotDate(str)-nowD())/36e5;
+
+/* The sample world was written around 23 September 2026. Dates are moved on in whole weeks as they reach the screen, so the demo always reads as this week. */
+const WKS=Math.max(0,Math.floor((Date.now()-DEMO0.getTime())/6048e5)),MFULL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MRX=/\b(\d{1,2})( |&nbsp;)(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\b(?: (\d{4}))?/g;
+const shiftTxt=x=>x.replace(MRX,(a,d,sp,m,y)=>{if(y&&y!=='2026'&&y!=='2027')return a;const k=MN3.indexOf(m.slice(0,3)),n=new Date(+y||(k<6?2027:2026),k,+d+7*WKS);return n.getDate()+sp+(m.length>4?MFULL[n.getMonth()]:MN3[n.getMonth()])+(y?' '+n.getFullYear():'')}).replace(/(?<!\d )\bJanuary 2027\b/g,a=>{const n=new Date(2027,Math.round(WKS/4.35),1);return MFULL[n.getMonth()]+' '+n.getFullYear()});
+const SH=h=>{if(!WKS)return h;let skip=0;return h.split(/(<[^>]*>)/).map(p=>{if(p[0]==='<'){if(/^<textarea|^<option(?![^>]*value=)/.test(p))skip=1;else if(/^<\/(textarea|option)/.test(p))skip=0;return p.replace(/(aria-label|title)="([^"]*)"/g,(a,k,v)=>k+'="'+shiftTxt(v)+'"')}return skip?p:shiftTxt(p)}).join('')};
 const fmtD=d=>d.getDate()+' '+MN3[d.getMonth()];
 const fmtDT=d=>DN[d.getDay()]+' '+d.getDate()+' '+MN3[d.getMonth()]+', '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
 const roleOpen=r=>r.daysLeft>0&&r.reviewing!==false;
@@ -3075,7 +3090,7 @@ function modalView(){
   }
   if(m.t==='match'){
     const r=S.roles.find(x=>x.id===m.rid),e=empEnt(r.emp);
-    inner=`${ch(rch(r))}${CHC[rch(r)].c==='#fff'?'<div class="scrim2"></div>':''}<div class="saved"><h2>They saved you a seat</h2><p>${esc(e.name)} liked you back for ${esc(r.title)}. Three quick questions, then pick a time to meet.</p>${btn('Take my seat','mstart',m.rid,'wide')}<button type="button" class="btn ghost wide" data-a="mclose">Keep looking</button></div>`;
+    inner=`${vid(rvOf(r))}<div class="scrim2"></div><div class="saved"><h2>They saved you a seat</h2><p>${esc(rvWho(r)[0])} at ${esc(e.name)} liked you back for ${esc(r.title)}. Three quick questions, then pick a time to meet.</p>${btn('Take my seat','mstart',m.rid,'wide')}<button type="button" class="btn ghost wide" data-a="mclose">Keep looking</button></div>`;
   }
   if(m.t==='reel'){
     const c=S.emp.cands.find(x=>x.id===m.id),i=rankOf(c);
@@ -3174,7 +3189,7 @@ function render(){
   const ct=$('#content',app),st=ct?ct.scrollTop:0,keep=!S.anim;
   const pvb=$('.pv-b',app),pvs=pvb?pvb.scrollTop:0;
   app.className=appClasses();
-  app.innerHTML=view()+modalView()+privView()+(S.push?`<div class="push ${S.push.fresh?'fresh':''}" role="status"><span class="lgw lgw-i">${LOGOI}</span><div class="grow"><b>Pew</b><div>${esc(S.push.text)}</div></div><span class="muted small">now</span></div>`:'')+(S.toast?`<div class="toast ${S.toast.fresh?'fresh':''}" role="status">${esc(S.toast.msg)}</div>`:'');
+  app.innerHTML=SH(view()+modalView()+privView()+(S.push?`<div class="push ${S.push.fresh?'fresh':''}" role="status"><span class="lgw lgw-i">${LOGOI}</span><div class="grow"><b>Pew</b><div>${esc(S.push.text)}</div></div><span class="muted small">now</span></div>`:'')+(S.toast?`<div class="toast ${S.toast.fresh?'fresh':''}" role="status">${esc(S.toast.msg)}</div>`:''));
   if(S.toast)S.toast.fresh=false;
   if(S.push)S.push.fresh=false;
   const npv=$('.pv-b',app);if(npv)npv.scrollTop=pvs;
@@ -3230,7 +3245,7 @@ function fit(){
   [app,dev,sc].forEach(e=>{e.style.width=w+'px';e.style.height=h+'px'});dev.style.transform='none';S.scale=1;
   vw.hidden=!big;
   const ic2=ph?'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>':'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>';
-  vw.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic2}</svg>${ph?'Full size':'Phone view'}`;
+  vw.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic2}</svg><span>${ph?'Full size':'Phone view'}</span>`;vw.classList.toggle('on',ph);
 }
 
 /* ---------- swipe deck ---------- */

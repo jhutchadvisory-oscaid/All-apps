@@ -53,3 +53,12 @@ body:is([data-scr=hello],[data-scr=book],[data-scr=pass],[data-scr=leave],[data-
 .wd .ble{display:block}.wd .ble .kh{position:relative;height:50cqh}.wd .dp{width:60cqw;bottom:-6cqh}
 .two1{width:calc(100% - 40px)}.cl{width:264px;padding-right:12px}.cl h1{font-size:30px}
 }
+
+/* computers: buttons sit under what they act on, and headings get room */
+@media (min-width:901px) and (min-height:540px){
+.wd .top:not(.ov){padding-bottom:18px}
+body:is([data-scr=hello],[data-scr=club],[data-scr=build],[data-scr=book],[data-scr=leave]) .body{flex:0 1 auto;padding-bottom:20px!important}
+body:is([data-scr=hello],[data-scr=club],[data-scr=build],[data-scr=book],[data-scr=leave]) .foot{border:0;padding-top:10px}
+body[data-scr=hello] .top{padding-top:13vh}body[data-scr=hello] h1{font-size:44px}
+.wd .kt{left:72px}
+}
