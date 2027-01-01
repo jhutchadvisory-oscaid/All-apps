@@ -23,7 +23,7 @@ function lights() {
 function pick(k) {
   cur = k; const h = H.find(x => x.k === k); document.documentElement.style.setProperty('--acc', h.c);
   $('#hn').textContent = h.n; $('#hq').textContent = h.q; $('#hb').textContent = `${h.by}, ${h.wk} minutes' walk, £${h.p} for the day`;
-  const im = new Image(); im.src = `app/room-${k}.webp`; im.alt = `The desk at ${h.n}`; im.className = 'in'; im.decode().catch(() => {}).then(() => { if (cur !== k) return; $('#pic').append(im); setTimeout(() => [...$('#pic').children].slice(0, -1).forEach(e => e.remove()), 550); });
+  const im = new Image(); im.src = `room-${k}-l.webp`; im.alt = `The desk at ${h.n}`; im.className = 'in'; im.decode().catch(() => {}).then(() => { if (cur !== k) return; $('#pic').append(im); setTimeout(() => [...$('#pic').children].slice(0, -1).forEach(e => e.remove()), 550); });
   document.querySelectorAll('.hs').forEach(e => e.setAttribute('aria-pressed', e.dataset.k === k));
 }
 $('#dys').innerHTML = DAY.map((d, i) => `<button data-d="${i}" aria-pressed="${!i}">${d}</button>`).join('');

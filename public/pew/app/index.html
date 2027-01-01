@@ -942,6 +942,9 @@ b{font-weight:800}
 .match .modal .saved h2{text-wrap:balance}.match .saved .btn:not(.ghost){color:#17181c}
 /* the phone view button: an icon until you point at it */
 #vw{right:auto;left:14px;bottom:14px;height:42px;padding:0 12px;gap:0;background:rgba(21,23,28,.82)}#vw span{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .25s,opacity .2s,margin .25s}#vw:hover span,#vw:focus-visible span,#vw.on span{max-width:110px;opacity:1;margin:0 4px 0 7px}
+/* just above phone width the line-up fills the page instead of stopping short of it */
+@media(min-width:425px) and (max-width:759px){.lg.home .lg-form{background:linear-gradient(transparent 380px,#e9bb82 560px),var(--p-lineup) 50% -38vw/100% auto no-repeat #e9bb82}}
+@media(min-width:550px) and (max-width:759px){.lg.home .lg-form{background:linear-gradient(transparent 380px,#e9bb82 520px),var(--p-lineup) 50% -58vw/100% auto no-repeat #e9bb82}}
 .scrim2{position:absolute;inset:50% 0 0;background:linear-gradient(transparent,var(--d) 85%);opacity:.75}
 .wonly{display:none}@container app (min-width:760px){.ponly{display:none}.wonly{display:block;margin-top:26px}}
 @font-face{font-family:'Rethink Sans';src:url(fonts/rethink-sans.woff2) format('woff2');font-weight:400 800;font-display:swap}
