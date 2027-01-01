@@ -10,3 +10,13 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Robots-Tag = "noindex"
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# The old Jeels addresses lead to Pew
+[[redirects]]
+  from = "/jeels/app/*"
+  to = "/pew/app/"
+  status = 301
+[[redirects]]
+  from = "/jeels/*"
+  to = "/pew/"
+  status = 301
